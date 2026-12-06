@@ -1,6 +1,7 @@
-// Thông tin chung của website. Đổi tại đây là đổi toàn site.
 export const SITE = {
   name: 'Mẹo Văn Phòng',
+  // Chữ hiện trong biểu tượng (logo) ở thanh trên cùng
+  logoText: 'VPP',
   description:
     'Mẹo, phím tắt và công thức Word, Excel, PowerPoint, Outlook, Teams, OneNote bằng tiếng Việt, ngắn gọn, dễ tra cứu.',
   // Địa chỉ thật của site (dùng cho sitemap, canonical, thẻ chia sẻ).
