@@ -1,8 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Không bật cacheComponents/partialPrefetching: site này dùng trang tĩnh (SSG) đơn giản
   turbopack: {
     rules: {
       "*.css": {
