@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import ReportLink from '@/components/ReportLink'
 import CopyButton from '@/components/CopyButton'
 import TipActions from '@/components/TipActions'
 import TipCard from '@/components/TipCard'
@@ -134,6 +135,7 @@ export default async function TipPage({ params }) {
         >
           Xem nguồn chính thức ↗
         </a>
+        <ReportLink tip={tip} />
       </div>
 
       <div className="mt-6 flex flex-wrap gap-1.5">
