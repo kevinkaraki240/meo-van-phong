@@ -15,6 +15,10 @@ export const metadata = {
     siteName: SITE.name,
     locale: 'vi_VN',
   },
+  // Mã xác minh quyền sở hữu với Google Search Console
+  verification: {
+    google: 'jYPDMzC1JNRJ03MVHuctCfQvHNaMWv6H8MWaVx73lno',
+  },
 }
 
 // Đặt giao diện sáng/tối trước khi trang hiện, tránh bị nháy màu
