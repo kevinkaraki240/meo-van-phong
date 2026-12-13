@@ -1,16 +1,15 @@
-import { SITE } from '@/lib/site'
+import Image from 'next/image'
 
-// Logo: ô vuông bo góc màu xanh, chữ trắng đậm. Đổi chữ tại SITE.logoText (src/lib/site.js).
+// Logo của site: file nằm ở public/logo.svg
 export default function Logo({ className = '' }) {
   return (
-    <span
-      aria-hidden="true"
-      className={
-        'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-excel text-[13px] font-extrabold tracking-tight text-white shadow-sm ' +
-        className
-      }
-    >
-      {SITE.logoText}
-    </span>
+    <Image
+      src="/logo.svg"
+      alt=""
+      width={40}
+      height={40}
+      unoptimized
+      className={'h-10 w-10 shrink-0 rounded-xl ' + className}
+    />
   )
 }
