@@ -105,7 +105,7 @@ export default function FormulasView() {
             </div>
           </article>
         ))}
-      </div>
+      </div> 
 
       {list.length === 0 && (
         <p className="mt-10 text-center text-slate-500 dark:text-slate-400">
